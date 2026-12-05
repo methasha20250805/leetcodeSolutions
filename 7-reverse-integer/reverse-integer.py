@@ -1,8 +1,6 @@
 class Solution:
     def reverse(self, x: int) -> int:
-        # Handle the edge case where abs(-2**31) would exceed 32-bit signed max
-        if x == -2147483648:
-            return 0
+
 
         sign = -1 if x < 0 else 1
         x = abs(x)
