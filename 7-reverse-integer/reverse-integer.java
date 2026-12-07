@@ -16,12 +16,13 @@ class Solution {
                 (reversed == Integer.MAX_VALUE / 10 && digit > 7)) {
                 return 0;
             }
+            else{
 
             // Check negative overflow
-            if (reversed < Integer.MIN_VALUE / 10 ||
+               if(reversed < Integer.MIN_VALUE / 10 ||
                 (reversed == Integer.MIN_VALUE / 10 && digit < -8)) {
                 return 0;
-            }
+            }}
 
             // Build the reversed number
             reversed = reversed * 10 + digit;
